@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ditaen Studio</title>
+<link rel="icon" href="icono.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra">
+  <div class="marca"><span class="logo"></span>ditaen <em>studio</em></div>
+  <div class="grupo">
+    <select id="selProyecto" title="Proyecto"></select>
+    <button id="btnNuevo" class="boton tenue" title="Crear un proyecto nuevo">+ Nuevo</button>
+  </div>
+  <div class="grupo">
+    <button id="btnDeshacer" class="boton icono" title="Deshacer (Ctrl+Z)">↶</button>
+    <button id="btnRehacer" class="boton icono" title="Rehacer (Ctrl+Y)">↷</button>
+  </div>
+  <div class="hueco"></div>
+  <span id="estadoGuardado" class="guardado">Guardado</span>
+  <button id="btnExportar" class="boton primario">Exportar video</button>
+</header>
+
+<main class="cuerpo">
+  <aside class="panel izquierdo">
+    <nav class="pestanas" id="pestanas">
+      <button data-pestana="medios" class="activa">Medios</button>
+      <button data-pestana="texto">Texto</button>
+      <button data-pestana="formas">Formas</button>
+      <button data-pestana="pedidos">Pedidos</button>
+    </nav>
+    <section class="pestana activa" id="p-medios">
+      <div class="soltar" id="zonaSoltar">
+        <strong>Arrastra aquí tus archivos</strong>
+        <span>videos, música, efectos de sonido, fotos y logos</span>
+        <button class="boton" id="btnImportar">Elegir archivos</button>
+        <input type="file" id="entradaArchivos" multiple hidden accept="video/*,audio/*,image/*">
+      </div>
+      <div id="avisoSubida" class="aviso" hidden></div>
+      <div id="listaMedios" class="medios"></div>
+    </section>
+    <section class="pestana" id="p-texto">
+      <p class="ayuda">Toca un estilo para ponerlo donde está la línea de tiempo.</p>
+      <div id="listaTextos" class="plantillas"></div>
+    </section>
+    <section class="pestana" id="p-formas">
+      <p class="ayuda">Formas y fondos para resaltar o tapar partes del video.</p>
+      <div id="listaFormas" class="plantillas"></div>
+    </section>
+    <section class="pestana" id="p-pedidos">
+      <p class="ayuda">Anota aquí lo que quieres que Claude cambie. Luego dile en el chat: <b>«revisa mis pedidos»</b>.</p>
+      <textarea id="textoPedido" rows="3" placeholder="Ej.: aquí pon la palabra GRATIS grande y un sonido de golpe"></textarea>
+      <button class="boton" id="btnPedido">Anotar en <span id="tiempoPedido">00:00</span></button>
+      <div id="listaPedidos" class="pedidos"></div>
+    </section>
+  </aside>
+
+  <section class="panel monitor">
+    <div class="cabecera"><span>PROGRAMA</span><span id="infoFormato" class="dato"></span></div>
+    <div class="lienzo" id="lienzo">
+      <div class="marco" id="marco"><div id="escenario"></div></div>
+      <div class="seleccion" id="cajaSeleccion" hidden><i id="asaEscala"></i></div>
+    </div>
+    <div class="transporte">
+      <button id="btnInicio" class="boton icono" title="Ir al inicio (Inicio)">⏮</button>
+      <button id="btnPlay" class="boton icono grande" title="Reproducir / pausar (Espacio)">▶</button>
+      <span id="reloj" class="reloj">00:00:00</span>
+      <span class="dato">/ <span id="relojTotal">00:00:00</span></span>
+    </div>
+  </section>
+
+  <aside class="panel derecho">
+    <div class="cabecera"><span id="tituloInspector">PROYECTO</span></div>
+    <div id="inspector" class="inspector"></div>
+  </aside>
+</main>
+
+<section class="panel linea">
+  <div class="herramientas">
+    <button id="btnCortar" class="boton" title="Cortar en la línea roja (S)">✂ Cortar</button>
+    <button id="btnDuplicar" class="boton" title="Duplicar (Ctrl+D)">Duplicar</button>
+    <button id="btnBorrar" class="boton" title="Borrar (Supr)">Borrar</button>
+    <span class="separador"></span>
+    <button id="btnPistaVisual" class="boton tenue">+ Pista de imagen</button>
+    <button id="btnPistaAudio" class="boton tenue">+ Pista de sonido</button>
+    <div class="hueco"></div>
+    <label class="zoom">Zoom <input type="range" id="zoomLinea" min="10" max="400" value="90"></label>
+  </div>
+  <div class="pistas" id="pistas">
+    <div class="cabezas" id="cabezas"></div>
+    <div class="carril" id="carril">
+      <div class="contenido" id="contenido">
+        <div class="regla" id="regla"></div>
+        <div id="filas"></div>
+        <div class="cursor" id="cursor"><b></b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="modal" id="modal" hidden>
+  <div class="tarjeta">
+    <h2 id="modalTitulo">Exportando…</h2>
+    <p id="modalTexto"></p>
+    <input type="text" id="modalEntrada" maxlength="60" hidden>
+    <div class="progreso"><i id="modalBarra"></i></div>
+    <div class="acciones" id="modalAcciones"></div>
+  </div>
+</div>
+
+<script type="module" src="editor.js"></script>
+</body>
+</html>

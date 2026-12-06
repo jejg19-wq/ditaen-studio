@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "nombre": "Demo",
+  "ancho": 1080,
+  "alto": 1920,
+  "fps": 30,
+  "fondo": "#000000",
+  "normalizar": true,
+  "pistas": [
+    {
+      "id": "V4",
+      "tipo": "visual",
+      "nombre": "Frases"
+    },
+    {
+      "id": "V3",
+      "tipo": "visual",
+      "nombre": "Textos"
+    },
+    {
+      "id": "V2",
+      "tipo": "visual",
+      "nombre": "Elementos"
+    },
+    {
+      "id": "V1",
+      "tipo": "visual",
+      "nombre": "Video"
+    },
+    {
+      "id": "A1",
+      "tipo": "audio",
+      "nombre": "Música"
+    },
+    {
+      "id": "A2",
+      "tipo": "audio",
+      "nombre": "Efectos"
+    }
+  ],
+  "clips": [
+    {
+      "id": "fondo",
+      "pista": "V1",
+      "tipo": "video",
+      "archivo": "fondo-demo.mp4",
+      "inicio": 0,
+      "duracion": 8,
+      "desde": 0,
+      "durOriginal": 8,
+      "volumen": 1,
+      "velocidad": 1,
+      "x": 0.5,
+      "y": 0.5,
+      "escala": 1,
+      "ajuste": "cubrir",
+      "zoom": {
+        "de": 1,
+        "a": 1.25
+      }
+    },
+    {
+      "id": "titulo",
+      "pista": "V3",
+      "tipo": "texto",
+      "texto": "ESTE ES TU\nEDITOR",
+      "inicio": 0.3,
+      "duracion": 2.6,
+      "x": 0.5,
+      "y": 0.3,
+      "escala": 1,
+      "fuente": "Arial Black",
+      "tam": 130,
+      "peso": 900,
+      "color": "#ffffff",
+      "mayusculas": true,
+      "sombra": true,
+      "anchoMax": 0.86,
+      "animarPor": "palabra",
+      "entrada": {
+        "tipo": "pop",
+        "dur": 0.45
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "etiqueta",
+      "pista": "V2",
+      "tipo": "texto",
+      "texto": "DITAEN STUDIO",
+      "inicio": 0.9,
+      "duracion": 2,
+      "x": 0.5,
+      "y": 0.47,
+      "escala": 1,
+      "fuente": "Bahnschrift",
+      "tam": 54,
+      "peso": 700,
+      "color": "#160a05",
+      "fondo": true,
+      "colorFondo": "#ff6a3d",
+      "entrada": {
+        "tipo": "izquierda",
+        "dur": 0.35
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.2
+      }
+    },
+    {
+      "id": "elegante",
+      "pista": "V3",
+      "tipo": "texto",
+      "texto": "Creativo",
+      "inicio": 3.1,
+      "duracion": 2.3,
+      "x": 0.5,
+      "y": 0.36,
+      "escala": 1,
+      "fuente": "Georgia",
+      "cursiva": true,
+      "tam": 230,
+      "peso": 400,
+      "color": "#8fc0ff",
+      "animarPor": "letra",
+      "entrada": {
+        "tipo": "desenfoque",
+        "dur": 0.6
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "linea",
+      "pista": "V2",
+      "tipo": "forma",
+      "forma": "rect",
+      "inicio": 3.4,
+      "duracion": 2,
+      "x": 0.5,
+      "y": 0.45,
+      "escala": 1,
+      "ancho": 0.5,
+      "alto": 0.004,
+      "color": "#ffffff",
+      "entrada": {
+        "tipo": "barrido",
+        "dur": 0.5
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.3
+      }
+    },
+    {
+      "id": "frase",
+      "pista": "V4",
+      "tipo": "texto",
+      "texto": "textos, música y efectos\nen un solo lugar",
+      "inicio": 3.7,
+      "duracion": 1.7,
+      "x": 0.5,
+      "y": 0.52,
+      "escala": 1,
+      "fuente": "Segoe UI",
+      "tam": 58,
+      "peso": 600,
+      "color": "#ffffff",
+      "sombra": true,
+      "animarPor": "palabra",
+      "entrada": {
+        "tipo": "subir",
+        "dur": 0.35
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.25
+      }
+    },
+    {
+      "id": "final",
+      "pista": "V3",
+      "tipo": "texto",
+      "texto": "Arrastra tu video\ny empezamos",
+      "inicio": 5.6,
+      "duracion": 2.4,
+      "x": 0.5,
+      "y": 0.42,
+      "escala": 1,
+      "fuente": "Segoe UI",
+      "tam": 96,
+      "peso": 700,
+      "color": "#ffd089",
+      "sombra": true,
+      "animarPor": "palabra",
+      "entrada": {
+        "tipo": "zoom",
+        "dur": 0.4
+      },
+      "salida": {
+        "tipo": "fundido",
+        "dur": 0.5
+      }
+    },
+    {
+      "id": "musica",
+      "pista": "A1",
+      "tipo": "audio",
+      "archivo": "musica-demo.mp3",
+      "inicio": 0,
+      "duracion": 8,
+      "desde": 0,
+      "durOriginal": 8,
+      "volumen": 0.6,
+      "fundidoEntrada": 0.5,
+      "fundidoSalida": 1.2
+    },
+    {
+      "id": "aire1",
+      "pista": "A2",
+      "tipo": "audio",
+      "archivo": "golpe-de-aire.mp3",
+      "inicio": 0.1,
+      "duracion": 0.7,
+      "desde": 0,
+      "durOriginal": 0.7,
+      "volumen": 0.8
+    },
+    {
+      "id": "aire2",
+      "pista": "A2",
+      "tipo": "audio",
+      "archivo": "golpe-de-aire.mp3",
+      "inicio": 2.9,
+      "duracion": 0.7,
+      "desde": 0,
+      "durOriginal": 0.7,
+      "volumen": 0.8
+    },
+    {
+      "id": "aire3",
+      "pista": "A2",
+      "tipo": "audio",
+      "archivo": "golpe-de-aire.mp3",
+      "inicio": 5.4,
+      "duracion": 0.7,
+      "desde": 0,
+      "durOriginal": 0.7,
+      "volumen": 0.8
+    }
+  ],
+  "pedidos": []
+}

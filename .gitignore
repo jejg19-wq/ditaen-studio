@@ -1,0 +1,23 @@
+# Dependencias y compilados
+node_modules/
+dist/
+
+# Proyectos y archivos del usuario: nunca se suben (videos, música, exportados)
+proyectos/
+fuentes/*
+!fuentes/.gitkeep
+
+# Secretos y configuración local
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+.wrangler/
+.dev.vars
+
+# Sistema
+Thumbs.db
+.DS_Store
+*.log
+.cloudflare/

@@ -1,0 +1,55 @@
+{
+  "name": "ditaen-studio",
+  "version": "0.1.0",
+  "description": "Editor de video local para reels: línea de tiempo, textos animados, música y exportación a MP4.",
+  "author": "Ditaen",
+  "private": true,
+  "main": "escritorio/principal.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "app": "electron .",
+    "instalador": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.ditaen.studio",
+    "productName": "Ditaen Studio",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "servidor.js",
+      "lib/**",
+      "app/**",
+      "escritorio/principal.js",
+      "escritorio/icono.ico",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "demo",
+        "to": "demo"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "escritorio/icono.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Ditaen-Studio-Instalador.exe",
+      "shortcutName": "Ditaen Studio",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "installerLanguages": [
+        "es_ES"
+      ],
+      "language": "3082"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}

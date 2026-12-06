@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ditaen-studio",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["servidor.js"],
+      "port": 4747
+    }
+  ]
+}
