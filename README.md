@@ -6,7 +6,9 @@ Editor de video para reels y videos cortos que funciona en tu propia computadora
 
 ## Descargar (Windows)
 
-Descarga el instalador desde la [última versión publicada](../../releases/latest) y ábrelo. Queda en el menú Inicio y en el escritorio como una aplicación más.
+Página de descarga: **https://ditaen-studio.jejg19.workers.dev**
+
+También puedes bajar el instalador desde la [última versión publicada](../../releases/latest). Ábrelo y sigue los pasos. Queda en el menú Inicio y en el escritorio como una aplicación más.
 
 - Windows puede mostrar el aviso "Windows protegió su PC" porque el instalador todavía no tiene firma digital. Pulsa **Más información → Ejecutar de todas formas**.
 - Necesita [ffmpeg](https://ffmpeg.org) instalado (`winget install Gyan.FFmpeg`) y Google Chrome o Microsoft Edge. Si falta algo, la aplicación lo avisa al abrir.
